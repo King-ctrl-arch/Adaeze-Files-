@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaeze Love Universe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&family=Fira+Code:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="background-effects"></div>
+
+    <section id="hero" class="glass-container">
+        <h1 class="script-font title-animate">Adaeze 💕</h1>
+        
+        <div class="code-wrapper">
+            <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="code-content">
+                <span id="typewriter"></span><span class="cursor">|</span>
+            </div>
+        </div>
+
+        <h2 class="subtitle">My favorite notification.</h2>
+        <p class="warning-badge">⚠️ Warning: Highly addictive (and tiny).</p>
+        <button id="enter-btn" class="main-btn">Enter Our Love Story</button>
+    </section>
+
+    <section id="fun-facts" class="hidden">
+        <h2 class="section-title">The Adaeze Files</h2>
+        <div class="card-grid">
+            <div class="glass-card">
+                <div class="icon">☀️</div>
+                <h3>Smile</h3>
+                <p>I promise to make you continue to smile forever.</p>
+            </div>
+            <div class="glass-card">
+                <div class="icon">🍟</div>
+                <h3>Hunger Level</h3>
+                <p>Gets hungry easily (Dangerous).</p>
+            </div>
+            <div class="glass-card interactive" id="height-card">
+                <div class="icon">📏</div>
+                <h3>Height</h3>
+                <p>Travel-size edition (Click me)</p>
+            </div>
+            <div class="glass-card">
+                <div class="icon">👑</div>
+                <h3>Status</h3>
+                <p>Certified Short Queen.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="height-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <h3>A Note on Dimensions</h3>
+            <p id="height-msg">You may be short…😂😂😂😂 but don't give up give Innnn!!!!😂😂</p>
+        </div>
+    </div>
+
+    <section id="memory-garden" class="hidden">
+        <h2 class="section-title">Memory Garden</h2>
+        <div class="polaroid-container">
+            
+            <div class="polaroid" data-type="image" data-src="Forever .jpeg" data-caption="Remember this day?">
+                <img src="Forever .jpeg" alt="Memory 1">
+                <p>You and I forever💖</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="Ouu.mp4" data-caption="I could listen to this laugh forever.">
+                <div class="play-overlay">▶</div>
+                <img src="Ouu.jpeg" alt="ouu">
+                <p>Gurlll ain't you sexxyyyy😫😝</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="CUTE.jpeg" data-caption="My little baby">
+                <img src="CUTE.jpeg" alt="Memory 3">
+                <p>Well aren't you a cute little one😂</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Eyes.jpeg" data-caption="Did I ever mention that you have the prettiest eyes?">
+                <img src="Eyes.jpeg" alt="Memory 4">
+                <p>Just look at us😊😊</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="My Angel.mp4" data-caption="POV: You trying to win an argument (and failing).">
+                <div class="play-overlay">▶</div>
+                <img src="My Angel.jpeg" alt="Video 2">
+                <p>Ughhhh Come and huggg meee😂😂</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Damnnn.jpeg" data-caption="My lock screen, my home screen, my everything.">
+                <img src="Damnnn.jpeg" alt="Memory 6">
+                <p>My favorite picture ever 😍</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Always.jpeg" data-caption="But lowkey we are really cute together in this one.">
+                <img src="Always.jpeg" alt="Memory 7">
+                <p>US</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="Fave.mp4" data-caption="Those dance moves though😂 💃">
+                <div class="play-overlay">▶</div>
+                <img src="Fave.jpeg" alt="Video 3">
+                <p>Let's dance together forever 😍</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="My Queen.mp4" data-caption="Making me fall in love with you more and more every day.">
+                <div class="play-overlay">▶</div>   
+                <img src="My Queen.jpeg" alt="Memory 9">
+                <p>Dressed Up</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="FUCK EM'.jpeg" data-caption="A word to the haters?😏😌😂😁">
+                <img src="FUCK EM'.jpeg" alt="Memory 10">
+                <p>Tell Em Babe😂😂</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="Funny.mp4" data-caption="How shhort you are😂">
+                <div class="play-overlay">▶</div>
+                <img src="Funny.jpeg" alt="Video 4">
+                <p>Night Walk</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Sleep.jpeg" data-caption="Chaleeee what a lovely way to sleep😂😂😂">
+                <img src="Sleep.jpeg" alt="Memory 12">
+                <p>Sleepy?</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Mirror.jpeg" data-caption="Never letting go.">
+                <img src="Mirror.jpeg" alt="Memory 13">
+                <p>Forever</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="Sexyy.mp4" data-caption="A lucky guy got to see this view every day.">
+                <div class="play-overlay">▶</div>
+                <img src="Sexyy.jpeg" alt="Video 5">
+                <p>Hot Stuff</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Together.jpeg" data-caption="Everything is fun with you.">
+                <img src="Together.jpeg" alt="Memory 15">
+                <p>First Date</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="Short.mp4" data-caption="Short but sweet. Just like you. ">
+                <div class="play-overlay">▶</div>
+                <img src="Short.jpeg" alt="Video 6">
+                <p>Cute</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Me.jpeg" data-caption="The man himself (looking at you, not me😂) 😌😌.">
+                <img src="Me.jpeg" alt="Memory 17">
+                <p>I am HIM !! Or what do you say? 😍</p>
+            </div>
+
+            <div class="polaroid" data-type="video" data-src="My love.mp4" data-caption="Just a random cute moment you captured.">
+                <div class="play-overlay">▶</div>
+                <img src="My love.jpeg" alt="Video 7">
+                <p>Candid</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="US.jpeg" data-caption="I get lost in your eyes every time.">
+                <img src="US.jpeg" alt="Memory 19">
+                <p>Beautiful</p>
+            </div>
+
+            <div class="polaroid" data-type="image" data-src="Close.jpeg" data-caption="I Love You.">
+                <img src="Close.jpeg" alt="Video 8">
+                <p>Crush on me pleaseeee😂😂</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="media-modal" class="modal">
+        <div class="modal-content glass-card media-content">
+            <span class="close-modal" id="close-media">&times;</span>
+            <img id="modal-img" class="media-element" src="" alt="">
+            <video id="modal-video" class="media-element hide" controls>
+                <source id="video-source" src="" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <p id="modal-caption"></p>
+        </div>
+    </div>
+
+    <section id="quiz-section" class="hidden">
+        <h2 class="section-title">How Well Do You Know Jaden?</h2>
+        <div class="glass-card quiz-container">
+            <div id="quiz-question-box">
+                <h3 id="question-text">Question goes here</h3>
+                <div id="options-container"></div>
+            </div>
+            <div id="quiz-result" class="hide">
+                <h3 id="result-title"></h3>
+                <p id="result-message"></p>
+                <button class="main-btn" onclick="location.reload()">Replay Love Story</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="voice-message" class="hidden">
+        <h2 class="section-title">Press Play When Ready</h2>
+        <div class="glass-card audio-wrapper">
+            <div class="audio-icon">🎙️</div>
+            <audio controls>
+                <source src="Court to Heart.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <p>Remember?😘😘.</p>
+        </div>
+    </section>
+
+    <section id="letter-section" class="hidden">
+        <h2 class="section-title">A Secret Note</h2>
+        <div class="envelope-container">
+            <div class="envelope" id="envelope">
+                <div class="back"></div>
+                <div class="letter">
+                    <div class="letter-content">
+                        <p><strong>My love ❤️💕,</strong></p>
+                        <p>
+                            It's our first valentine's together and it's quite unfortunate that I can't spend it with you , but trust me you would enjoy it regardless okay 😂😂 I love you so much . muahhhh
+                        </p>
+                        <p>You are my happiness. ❤️</p>
+                        <p class="signature">- Jaden</p>
+                    </div>
+                </div>
+                <div class="front"></div>
+                <div class="top"></div>
+                <div class="shadow"></div>
+            </div>
+            <p class="click-hint">Tap the envelope to open 💌</p>
+        </div>
+    </section>
+
+    <section id="finale" class="hidden">
+        <div class="glass-container">
+            <h2>One Last Thing...</h2>
+            <button id="love-btn" class="main-btn pulse">Calculate My Love</button>
+            <div id="counter-display" class="hide">0%</div>
+            <h1 id="final-message" class="script-font hide">Love exceeds measurable limits.</h1>
+        </div>
+    </section>
+
+    <footer>
+        <p>Never doubt my love for you babe I am your number one fan and I love you so so much.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

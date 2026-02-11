@@ -1,0 +1,359 @@
+/* Keep all previous Root Variables & Body styles */
+:root {
+    --bg-gradient: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 50%, #e0c3fc 100%);
+    --glass-bg: rgba(255, 255, 255, 0.25);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --text-color: #4a4a4a;
+    --primary-color: #ff6b81;
+    --font-script: 'Dancing Script', cursive;
+    --font-body: 'Nunito', sans-serif;
+    --font-code: 'Fira Code', monospace; /* New Font for code */
+}
+
+/* ... Keep previous Reset & Typography ... */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: var(--bg-gradient);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    font-family: var(--font-body);
+    color: var(--text-color);
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding-bottom: 50px;
+}
+.hidden { display: none; opacity: 0; transition: opacity 1s; }
+.visible { display: block; opacity: 1; }
+.hide { display: none !important; }
+h1 { font-family: var(--font-script); font-size: 4rem; color: var(--primary-color); }
+h2 { font-size: 2rem; margin-bottom: 1rem; color: #555; }
+h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+p { font-size: 1.1rem; line-height: 1.6; }
+
+/* ... Glassmorphism & Hero ... */
+.glass-container, .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+}
+#hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+}
+
+/* --- NEW: Code Editor Styles --- */
+.code-wrapper {
+    background: rgba(40, 44, 52, 0.9); /* Dark VS Code theme */
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px 0;
+    width: 90%;
+    max-width: 400px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.code-header {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.dot { width: 12px; height: 12px; border-radius: 50%; }
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+.code-content {
+    font-family: var(--font-code);
+    color: #abb2bf;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+#typewriter { color: #c678dd; font-weight: bold; } /* Purple keyword color */
+.cursor {
+    animation: blink 1s infinite;
+    color: white;
+}
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+/* ... Warning Badge & Buttons (Keep Unchanged) ... */
+.warning-badge {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    margin: 20px 0;
+    font-weight: bold;
+    color: #e55039;
+}
+.main-btn {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-family: var(--font-body);
+    font-weight: bold;
+}
+.main-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 107, 129, 0.4);
+}
+.pulse { animation: pulse 2s infinite; }
+
+/* ... Fun Facts (Keep Unchanged) ... */
+section { padding: 40px 20px; text-align: center; }
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.icon { font-size: 3rem; margin-bottom: 10px; }
+.interactive { cursor: pointer; transition: 0.3s; }
+.interactive:hover { transform: scale(1.05); background: rgba(255, 255, 255, 0.4); }
+
+/* ... Memory Garden & Video Styles ... */
+.polaroid-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.polaroid {
+    background: white;
+    padding: 15px 15px 40px 15px;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.1);
+    transform: rotate(-3deg);
+    transition: 0.3s;
+    cursor: pointer;
+    width: 250px;
+    position: relative; /* Needed for play overlay */
+}
+/* Video Play Overlay */
+.play-overlay {
+    position: absolute;
+    top: 35%; /* Center vertically approx */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    color: rgba(255,255,255,0.9);
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    z-index: 5;
+    pointer-events: none;
+}
+.polaroid:nth-child(even) { transform: rotate(3deg); }
+.polaroid:hover { transform: rotate(0) scale(1.1); z-index: 10; }
+.polaroid img { width: 100%; border-radius: 2px; }
+.polaroid p { margin-top: 15px; font-family: var(--font-script); font-size: 1.5rem; color: #333; }
+
+/* ... Modals (Updated for Video) ... */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); /* Slightly darker for cinema feel */
+    justify-content: center;
+    align-items: center;
+}
+.modal-content {
+    background: white;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    text-align: center;
+}
+.media-element {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    max-height: 60vh; /* Prevent it from being too tall */
+    object-fit: contain;
+}
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 101;
+    color: #333;
+}
+
+/* ... Quiz, Voice, Footer, Keyframes (Keep Unchanged) ... */
+.quiz-container { max-width: 600px; margin: 0 auto; }
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 2px solid var(--primary-color);
+    background: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.2s;
+}
+.option-btn:hover { background: var(--primary-color); color: white; }
+.audio-wrapper { max-width: 500px; margin: 0 auto; text-align: center; }
+audio { width: 100%; margin: 20px 0; }
+#counter-display { font-size: 4rem; font-weight: bold; color: var(--primary-color); margin: 20px 0; }
+footer { text-align: center; padding: 20px; font-size: 0.9rem; opacity: 0.7; }
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255, 107, 129, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(255, 107, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 107, 129, 0); }
+}
+@keyframes float {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+}
+.floating-item {
+    position: fixed;
+    bottom: -10%;
+    font-size: 2rem;
+    animation: float 10s linear forwards;
+    pointer-events: none;
+    z-index: -1;
+}
+/* --- Secret Envelope Styles --- */
+#letter-section {
+    perspective: 1000px;
+    padding-bottom: 100px; /* Space for the letter to pop up */
+}
+
+.envelope-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.envelope {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background: #ff6b81;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.envelope:hover {
+    transform: scale(1.02);
+}
+
+.front {
+    position: absolute;
+    width: 0;
+    height: 0;
+    z-index: 3;
+    border-top: 100px solid transparent;
+    border-right: 150px solid #ff8fa3; /* Slightly lighter pink */
+    border-bottom: 100px solid #ff8fa3;
+    border-left: 150px solid #ff6b81;
+    bottom: 0;
+}
+
+.top {
+    position: absolute;
+    top: 0;
+    width: 0;
+    height: 0;
+    z-index: 4;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-top: 100px solid #ff4757; /* Darker pink for flap */
+    transform-origin: top;
+    transition: transform 0.5s 0.5s, z-index 0.2s 0.5s;
+}
+
+.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ff6b81;
+    z-index: 1;
+}
+
+.letter {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 270px;
+    height: 180px;
+    background: white;
+    z-index: 2;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.6s 1s, z-index 0.2s 1s;
+    overflow: hidden; /* Hide text initially */
+    font-family: var(--font-script);
+    font-size: 1.2rem;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.letter p {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.signature {
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-top: 10px;
+}
+
+.click-hint {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #666;
+    animation: bounce 2s infinite;
+}
+
+/* Open Animation Classes */
+.envelope.open .top {
+    transform: rotateX(180deg);
+    z-index: 1; /* Moves flap behind letter */
+    transition: transform 0.5s;
+}
+
+.envelope.open .letter {
+    transform: translateY(-150px); /* Slides letter up */
+    z-index: 5; /* Brings letter to very front */
+    height: auto; /* Allow expanding if text is long */
+    min-height: 250px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transition: transform 0.6s 0.5s;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
